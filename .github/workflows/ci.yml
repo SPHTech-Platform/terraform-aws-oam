@@ -11,7 +11,7 @@ permissions:
   security-events: write
 jobs:
   ci:
-    uses: SPHTech-Platform/platform-reusable-workflow/.github/workflows/tofu.yaml@ca0c0931167298a643e0ab81165fbd8c552d59ee # v2.2.8
+    uses: SPHTech-Platform/platform-reusable-workflow/.github/workflows/tofu.yaml@4b305eb628231110a11c6bbfcf67940408ae8e40 # v2.2.11
     with:
       upload_sarif: false
       runner_label: platform-eng-ent-v2-dual
